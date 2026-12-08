@@ -10,6 +10,8 @@ def multiply(a, b):
 
 import math
 
+__all__ = ["add", "multiply", "sin", "cos", "tan", "sqrt", "log"]
+
 def sin(x):
     """Return the sine of x (x in radians)."""
     return math.sin(x)
